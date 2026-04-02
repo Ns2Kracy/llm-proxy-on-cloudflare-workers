@@ -2,7 +2,7 @@
 // Docs: https://developers.cloudflare.com/workers/wrangler/configuration/
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "llm-proxy",
+  "name": "llm-proxy-on-cloudflare-workers",
   "main": "src/index.ts",
   // Compatibility dates
   // Docs: https://developers.cloudflare.com/workers/configuration/compatibility-dates/
